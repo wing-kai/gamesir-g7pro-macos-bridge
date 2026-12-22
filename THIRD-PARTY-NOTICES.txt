@@ -1,6 +1,9 @@
 G7Pro Bridge 第三方组件声明 / Third-Party Notices
 
-G7Pro Bridge 本身以 GNU AGPL v3 发布，见 LICENSE。
+G7Pro Bridge App 本体：Copyright © 2026 wing-kai，保留所有权利 / All rights reserved.
+已发布的 v1.0 仍按 GNU AGPL v3 授权。
+LICENSE 是 GNU AGPL v3 全文，适用于 App 内含的 PlayTools 及其改版，不适用于 App 本体。
+
 改版 PlayTools 的源代码 / Source code of the modified PlayTools:
 https://github.com/wing-kai/gamesir-g7pro-macos-bridge/tree/main/playtools
 

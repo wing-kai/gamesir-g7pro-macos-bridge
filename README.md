@@ -39,7 +39,10 @@ App 会自动检查更新，也可以在 设置 → 关于 里点「检查更新
 
 ## 许可
 
-本项目以 [GNU AGPL v3](LICENSE) 发布。App 内含的改版 PlayTools，其补丁与构建脚本在 [playtools/](playtools)。内含的第三方组件及其许可见 [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt)。
+- G7Pro Bridge App 本体：Copyright © 2026 wing-kai，保留所有权利。已发布的 v1.0 仍按 GNU AGPL v3 授权。
+- App 内含的改版 PlayTools：[GNU AGPL v3](LICENSE)，补丁与构建脚本在 [playtools/](playtools)。
+
+内含的第三方组件及其许可见 [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt)。
 
 ## 致谢
 
